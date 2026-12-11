@@ -65,8 +65,8 @@ TolkTolk records: [["9fb440435a0466471535fbd53edeba3bfb5abf47f12a7890ef30b676065
         <message>
             <source>Nitrux Portal Test</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["744de2567383f0c22a330b9a090d512ba08d0ba4e4ed265305b85119b405f795", "contextual:337f592ca200fdf77cfbed725262cd974f627436c6f411f88fb5cb4747dd695c"]]</translatorcomment>
-            <translation>TestWindow</translation>
+TolkTolk records: [["146710677ab1197a61b21f613eb2b5f9be54ab1463124482e04bd8ee97da4bd3", "contextual:337f592ca200fdf77cfbed725262cd974f627436c6f411f88fb5cb4747dd695c"]]</translatorcomment>
+            <translation>Test du portail Nitrux</translation>
         </message>
         <message>
             <source>Portal Test</source>
